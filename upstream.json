@@ -1,10 +1,10 @@
 {
     "vencord": {
         "repo": "https://github.com/Vendicated/Vencord",
-        "commit": "ce9355e9a93e369c7295fa162ad563f7f97b1ff7"
+        "commit": "d2ca11f59747f1c4fb7c10a3fee62c2ef40186f2"
     },
     "vesktop": {
         "repo": "https://github.com/Vencord/Vesktop",
-        "commit": "d5669a024c557b976930c5a90991218b9136e2eb"
+        "commit": "5a88ee7b80ca64991079f53bc0ded5ef23093180"
     }
 }
